@@ -1,16 +1,84 @@
-# React + Vite
+UniVentures – A Collaborative Pitching Platform
+A platform where ideas meet the people who can build them.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+UniVentures is a frontend-based web application designed to help entrepreneurs, developers, designers, and investors connect, collaborate, and grow startup ideas together.
 
-Currently, two official plugins are available:
+Overview
+Many students and early-stage founders have great ideas but lack:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A team to build the product
+Access to investors
+Early feedback on their ideas
+UniVentures solves this by providing:
 
-## React Compiler
+✔ Idea showcasing platform
+✔ Team formation opportunities
+✔ Networking with like-minded people
+✔ Early-stage collaboration
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Problem Statement
+❌ No proper platform for student startup collaboration
+❌ Difficulty in finding team members (devs/designers/marketers)
+❌ Limited access to early feedback
+❌ Lack of visibility for new ideas
+Solution
+A web platform where users can:
 
-## Expanding the ESLint configuration
+Upload startup ideas (pitch)
+Explore other startup ideas
+Connect with collaborators
+Manage ideas via dashboard
+User Roles
+Entrepreneur
+Investor
+Developer
+Designer
+Marketer
+Features
+1️Startup Pitch Creation
+Title
+Problem statement
+Solution
+Market details
+Team info
+Funding requirement
+Pitch video / PDF (UI placeholder)
+Explore Startups
+Filter by domain:
+AI
+Fintech
+Health
+EdTech
+E-commerce
+Collaboration System
+Follow startups
+Send collaboration requests
+Save ideas
+Dashboard
+My Ideas
+Requests
+Saved startups
+Authentication UI (Frontend)
+Login / Signup pages
+Tech Stack
+Frontend
+HTML
+CSS
+JavaScript
+React
+Tools
+Figma (UI Design)
+Git & GitHub (Version Control)
+LocalStorage / Mock JSON (Data Simulation)
+How to Run the Project
+# Clone the repository
+git clone https://github.com/Kshamapandey22/Univentures
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Go into the project folder
+cd univentures
+
+# Install dependencies
+npm install
+
+# Run the app
+npm start
